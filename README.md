@@ -1,7 +1,7 @@
 <div align="center">
 
 # Leandro Arraes
-### Desenvolvedor Full Stack | Arquitetura de Software & Cloud
+### Technical Product Manager | Solutions Architect | Senior Software Engineer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leandro-arraes/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leandro.arraes.182@gmail.com)
@@ -14,8 +14,9 @@
 
 ### 👨‍💻 Sobre Mim / Resumo Profissional
 
-Desenvolvedor **Full Stack e Arquiteto de Soluções** com experiência no ciclo completo de engenharia corporativa, combinando arquiteturas modulares de alta escala à produtividade do ecossistema **TypeScript / Node.js (NestJS)** e à construção de interfaces modernas com **Next.js, React e Vue.js**.
+**Technical Product Manager (PO Técnico), Solutions Architect e Senior Software Engineer** com +8 anos de experiência conectando estratégia de negócios, engenharia de produto e desenvolvimento full stack hands-on em **SaaS B2B (Construtech)** e projetos enterprise de **Energia / Offshore**. Atuação ponta a ponta: discovery com diretoria e usuários, modelagem **BPMN (AS-IS/TO-BE)**, **PRDs**, prototipação navegável e priorização de MVP, sobre base sólida em **TypeScript / Node.js (NestJS)**, **Next.js, React e Vue.js**.
 
+- 🧭 **Produto & Discovery (TPM / PO Técnico):** Discovery com stakeholders executivos e usuários finais, modelagem BPMN 2.0, especificação de PRDs, prototipação funcional navegável e priorização de backlog e MVP.
 - 🚀 **Engenharia de Software & Produtos em Escala:** Atuação em plataformas corporativas de alta criticidade (*Tá no Docs*, *Diário de Obras*, *Meu Templo* e plataforma multi-SaaS), desenvolvendo microsserviços que processam **+500 mil requisições/mês com 99.9% de SLA**.
 - 💳 **Arquitetura SaaS & Faturamento:** Especialista em governança multi-tenancy, backoffices corporativos (Laravel/Filament) e integração completa de gateways financeiros (Asaas API v3, split de pagamentos e webhooks).
 - 🧪 **Engenharia de Qualidade (SQA):** Aplicação de testes automatizados (Jest, Supertest, E2E), padrões de projeto (Clean Architecture, SOLID, Design Patterns) e pipelines CI/CD com Docker.
